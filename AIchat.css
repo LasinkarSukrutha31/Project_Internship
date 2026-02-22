@@ -1,0 +1,92 @@
+.chat-icon {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  font-size: 28px;
+  background: #7c3aed;
+  padding: 12px;
+  border-radius: 50%;
+  cursor: pointer;
+  color: white;
+}
+
+.ai-chat {
+  position: fixed;
+  bottom: 90px;
+  right: 25px;
+  width: 260px;
+  background: #0f172a;
+  padding: 15px;
+  border-radius: 14px;
+  color: white;
+}
+
+.ai-chat input {
+  width: 100%;
+  padding: 8px;
+  margin-top: 8px;
+  border-radius: 8px;
+  border: none;
+}
+
+.ai-chat button {
+  margin-top: 8px;
+  width: 100%;
+  background: #8b5cf6;
+  border: none;
+  padding: 8px;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* POPUP */
+.popup-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.popup-card {
+  background: #111827;
+  padding: 25px;
+  border-radius: 16px;
+  width: 320px;
+  color: white;
+}
+
+.popup-card button {
+  margin-top: 15px;
+  width: 100%;
+  background: #7c3aed;
+  border: none;
+  padding: 8px;
+  color: white;
+  border-radius: 8px;
+}
+
+.chat-icon {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+
+  width: 56px;
+  height: 56px;
+
+  background: linear-gradient(135deg, #7c3aed, #9333ea);
+  color: white;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 26px;
+  border-radius: 50%;
+  cursor: pointer;
+
+  z-index: 10000;              /* 🔥 VERY IMPORTANT */
+  box-shadow: 0 10px 30px rgba(124, 58, 237, 0.6);
+}

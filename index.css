@@ -1,0 +1,287 @@
+/* ===================== RESET ===================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  overflow-x: hidden;
+}
+
+/* ===================== BODY BACKGROUND ===================== */
+body {
+  background: radial-gradient(circle at top, #1b1f3b, #050510);
+  color: #ffffff;
+  position: relative;
+}
+
+/* ===================== STAR LAYERS ===================== */
+.stars,
+.stars2,
+.stars3 {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  background-repeat: repeat;
+  z-index: -1;
+  pointer-events: none;
+}
+
+/* Small stars */
+.stars {
+  background-image:
+    radial-gradient(1px 1px at 20px 30px, #fff, transparent),
+    radial-gradient(1px 1px at 50px 160px, #fff, transparent),
+    radial-gradient(1px 1px at 90px 40px, #fff, transparent),
+    radial-gradient(1px 1px at 130px 80px, #fff, transparent),
+    radial-gradient(1px 1px at 160px 120px, #fff, transparent);
+  background-size: 250px 250px;
+  animation: moveStars 120s linear infinite,
+             blinkStars 4s ease-in-out infinite;
+}
+
+/* Medium stars */
+.stars2 {
+  background-image:
+    radial-gradient(2px 2px at 40px 60px, #a78bfa, transparent),
+    radial-gradient(2px 2px at 120px 140px, #c7d2fe, transparent),
+    radial-gradient(2px 2px at 200px 100px, #a78bfa, transparent);
+  background-size: 400px 400px;
+  animation: moveStars 180s linear infinite,
+             blinkStars 6s ease-in-out infinite;
+}
+
+/* Large stars */
+.stars3 {
+  background-image:
+    radial-gradient(3px 3px at 80px 120px, #e0e7ff, transparent),
+    radial-gradient(3px 3px at 220px 260px, #ddd6fe, transparent);
+  background-size: 600px 600px;
+  animation: moveStars 240s linear infinite,
+             blinkStars 8s ease-in-out infinite;
+}
+
+/* ===================== ANIMATIONS ===================== */
+@keyframes moveStars {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-1000px);
+  }
+}
+
+@keyframes blinkStars {
+  0%,
+  100% {
+    opacity: 0.8;
+  }
+  50% {
+    opacity: 0.4;
+  }
+}
+
+/* ===================== SECTIONS ===================== */
+.section {
+  padding: 100px 8%;
+  position: relative;
+  z-index: 1;
+}
+
+h1 {
+  font-size: 56px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+h2 {
+  font-size: 42px;
+  margin-bottom: 16px;
+  text-align: center;
+}
+
+p {
+  color: #b9b9d2;
+  line-height: 1.7;
+  font-size: 16px;
+}
+
+/* ===================== BUTTON ===================== */
+.btn {
+  padding: 14px 34px;
+  background: linear-gradient(90deg, #8b5cf6, #6366f1);
+  border: none;
+  border-radius: 30px;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 30px rgba(139, 92, 246, 0.5);
+}
+
+/* ===================== HERO ===================== */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.hero-text {
+  max-width: 550px;
+}
+
+.hero-text span {
+  background: linear-gradient(90deg, #a78bfa, #60a5fa);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* ===================== SOCIAL ICONS ===================== */
+.socials {
+  display: flex;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.socials a {
+  font-size: 22px;
+  color: #c7d2fe;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.socials a:hover {
+  color: #a78bfa;
+  transform: translateY(-4px);
+}
+/* ================= BACKGROUND SHAPES ================= */
+.bg-shapes {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  background: radial-gradient(circle at top, #1b1f3b, #050510);
+}
+
+/* COMMON SHAPE STYLE */
+.shape {
+  position: absolute;
+  opacity: 0.6;
+  animation: floatUp linear infinite, blink 4s ease-in-out infinite;
+  filter: blur(0.3px);
+}
+
+/* ================= CIRCLE ================= */
+.circle {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: radial-gradient(circle, #c7d2fe, #6366f1);
+}
+
+/* ================= DIAMOND ================= */
+.diamond {
+  width: 16px;
+  height: 16px;
+  background: linear-gradient(135deg, #a78bfa, #6366f1);
+  transform: rotate(45deg);
+}
+
+/* ================= SIZES ================= */
+.small {
+  width: 10px;
+  height: 10px;
+  animation-duration: 20s;
+}
+
+.big {
+  width: 28px;
+  height: 28px;
+  animation-duration: 45s;
+}
+
+/* ================= POSITIONS ================= */
+.shape:nth-child(1) {
+  left: 10%;
+  bottom: -10%;
+  animation-duration: 60s;
+}
+
+.shape:nth-child(2) {
+  left: 30%;
+  bottom: -20%;
+  animation-duration: 75s;
+}
+
+.shape:nth-child(3) {
+  left: 50%;
+  bottom: -15%;
+  animation-duration: 50s;
+}
+
+.shape:nth-child(4) {
+  left: 70%;
+  bottom: -25%;
+  animation-duration: 85s;
+}
+
+.shape:nth-child(5) {
+  left: 90%;
+  bottom: -30%;
+  animation-duration: 110s;
+}
+
+/* ================= ANIMATIONS ================= */
+@keyframes floatUp {
+  from {
+    transform: translateY(0) rotate(45deg);
+  }
+  to {
+    transform: translateY(-120vh) rotate(405deg);
+  }
+}
+
+@keyframes blink {
+  0%, 100% {
+    opacity: 0.7;
+  }
+  50% {
+    opacity: 0.3;
+  }
+}
+/* Horizontal Achievements List with Diamonds */
+.achievements-list {
+  display: flex;
+  gap: 30px; /* space between each achievement */
+  justify-content: center;
+  flex-wrap: wrap; /* wrap on smaller screens */
+  margin-top: 20px;
+}
+
+.achievements-list .achievement {
+  display: flex;
+  align-items: center;
+  font-size: 14px;
+  color: #c7d2fe;
+  gap: 8px; /* space between diamond and text */
+}
+
+/* Diamond shape */
+.achievements-list .achievement::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  background: linear-gradient(135deg, #a78bfa, #6366f1);
+  transform: rotate(45deg);
+  display: inline-block;
+}

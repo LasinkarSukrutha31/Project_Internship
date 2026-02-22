@@ -1,0 +1,26 @@
+Name: L Sukrutha
+
+Education:
+B.Tech in Computer Science Engineering, Mahatma Gandhi Institute of Technology, Hyderabad (CGPA: 8.98)
+Diploma in Computer Science Engineering, Government Polytechnic College, Masab Tank (CGPA: 9.84)
+SSC, Liberty High School, Nizamabad (CGPA: 10.0)
+
+Experience:
+Training and Developer at RKJ Technologies Pvt Ltd (Dec 2022 – May 2023)
+Worked on Python algorithms, basic machine learning concepts, and a car price prediction project using multiple linear regression.
+
+Projects:
+Online Voting System built using HTML and Python. Aadhaar-based authentication and face recognition using OpenCV and KNN were used to prevent duplicate voting.
+Crossword Puzzle Solver using AI concepts (Constraint Satisfaction Problems) developed in Python with a simple GUI.
+
+Skills:
+Programming: C, Java, Python, PHP, JavaScript
+Web: HTML, CSS, JavaScript, MERN Stack
+Databases: MySQL, Oracle
+AI/ML: Machine Learning, KNN, Multiple Linear Regression, OpenCV
+Tools: GitHub, VS Code, Docker, Kubernetes
+
+Achievements:
+507 Rank in POLYCET
+Solved 300+ CodeChef and 220+ LeetCode problems
+HackerRank badges in Java, Python, SQL

@@ -1,0 +1,89 @@
+/* ===================== INFO SECTION SPACING ===================== */
+.info-section {
+  padding: 40px 40px;      /* smaller top/bottom padding */
+  margin-top: -200px;       /* lift section closer to Hero */
+}
+
+/* Section headings */
+.info-section h2 {
+  margin-top: 0;           /* remove extra space above headings */
+  margin-bottom: 10px;     /* small gap below heading */
+  text-align: center;
+  color: #a78bfa;
+}
+
+/* Grid layout */
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 15px;               /* space between cards */
+  margin-bottom: 40px;     /* space after grid before next section */
+}
+
+/* Info Cards */
+.info-card {
+  background: #0f172a;
+  border-radius: 16px;
+  padding: 12px 15px;       /* slightly reduced padding for compact look */
+  border: 1px solid rgba(124, 58, 237, 0.2);
+  transition: all 0.3s ease;
+}
+
+.info-card:hover {
+  transform: translateY(-4px);
+  border-color: #7c3aed;
+  box-shadow: 0 8px 25px rgba(124, 58, 237, 0.25);
+}
+
+.info-card h3 {
+  color: white;
+  font-size: 20px;
+  margin-bottom: 6px;       /* smaller gap for compact look */
+}
+
+.info-card p {
+  color: #94a3b8;
+  font-size: 14px;
+  line-height: 1.5;
+  margin-bottom: 4px;       /* smaller gap between lines */
+}
+
+.info-card ul {
+  padding-left: 16px;
+  margin-top: 6px;
+  color: #c7d2fe;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+/* ===================== CERTIFICATIONS & PUBLICATIONS ===================== */
+.certifications-section {
+  margin-top: 30px;        /* reduce space above certifications */
+}
+
+.cert-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;               /* slightly smaller horizontal gap */
+  margin-top: 16px;        /* smaller vertical spacing below heading */
+}
+
+.cert-item {
+  display: flex;
+  align-items: center;
+  font-size: 14px;
+  color: #c7d2fe;
+  gap: 6px;                /* smaller space between diamond and text */
+  white-space: nowrap;
+}
+
+/* Diamond bullet */
+.cert-item::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  background: linear-gradient(135deg, #a78bfa, #6366f1);
+  transform: rotate(45deg);
+  display: inline-block;
+}

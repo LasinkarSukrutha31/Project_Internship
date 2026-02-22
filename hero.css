@@ -1,0 +1,209 @@
+/* ===================== HERO SECTION ===================== */
+.hero {
+  min-height: 90vh;
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr; 
+  align-items: center;
+  padding: 0 100px;
+  gap: 40px;
+}
+
+/* ===================== HERO LEFT ===================== */
+.hero-left {
+  max-width: 600px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* Main Heading */
+.hero-left h1 {
+  font-size: 52px;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 16px; /* gap below heading */
+}
+
+.hero-left h1 span {
+  background: linear-gradient(135deg, #7c3aed, #9333ea);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Typing Role */
+.hero-left h2 {
+  margin-top: 0;
+  margin-bottom: 20px; /* space below typing text */
+  font-size: 28px;
+  color: #cbd5f5;
+}
+
+.typing {
+  color: #a78bfa;
+}
+
+.cursor {
+  color: #a78bfa;
+  animation: blink 1s infinite;
+}
+
+@keyframes blink {
+  0%, 50%, 100% { opacity: 1; }
+  25%, 75% { opacity: 0; }
+}
+
+/* Paragraph */
+.hero-left p {
+  margin-top: 0;
+  margin-bottom: 32px; /* gap before buttons card */
+  line-height: 1.8;
+  color: #94a3b8;
+  font-size: 16px;
+}
+
+/* ===================== HERO BUTTONS CARD ===================== */
+.hero-buttons-card {
+  margin-top: 0;
+  padding: 24px 32px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px; /* spacing between buttons */
+  background: #0f172a; 
+  border-radius: 16px;
+  border: 1px solid rgba(124, 58, 237, 0.2);
+  box-shadow: 0 12px 35px rgba(124, 58, 237, 0.25);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hero-buttons-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 45px rgba(124, 58, 237, 0.35);
+}
+
+/* Buttons inside the card */
+.hero-buttons-card .btn {
+  display: flex;
+  align-items: center;
+  gap: 8px; /* space between icon and text */
+  justify-content: center;
+  font-size: 15px;
+  padding: 12px 24px;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+/* Primary Buttons */
+.btn.primary {
+  background: linear-gradient(135deg, #7c3aed, #9333ea);
+  color: white;
+  border: none;
+  transition: all 0.3s ease;
+}
+
+.btn.primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(124, 58, 237, 0.35);
+}
+
+/* Secondary Button */
+.btn.secondary {
+  border: 1px solid #7c3aed;
+  color: #a78bfa;
+  background: transparent;
+  transition: all 0.3s ease;
+}
+
+.btn.secondary:hover {
+  background: rgba(124, 58, 237, 0.15);
+  transform: translateY(-2px);
+}
+
+/* ===================== HERO RIGHT ===================== */
+.hero-right {
+  display: flex;
+  justify-content: flex-start; 
+  align-items: center;
+}
+
+.glow-circle {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background: radial-gradient(circle, #7c3aed, transparent 70%);
+  filter: blur(80px);
+}
+
+/* ===================== RESPONSIVE ===================== */
+@media (max-width: 1024px) {
+  .hero {
+    flex-direction: column;
+    justify-content: center;
+    padding: 40px 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  
+  
+  .hero-left h1 {
+    font-size: 44px;
+  }
+  
+  .hero-left h2 {
+    font-size: 24px;
+  }
+  
+  .hero-left p {
+    font-size: 15px;
+  }
+  
+  .hero-buttons-card {
+    justify-content: center;
+  }
+}
+/* ================= RIGHT IMAGE ================= */
+.hero-right {
+  position: relative;
+  width: 200px;
+  height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-right img {
+  width: 240px;         
+  height: auto;
+  border-radius: 50%;
+  animation: float 6s ease-in-out infinite;
+}
+
+/* GLOW EFFECT */
+.hero-right::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle, #8b5cf6, transparent 60%);
+  filter: blur(80px);
+  opacity: 0.6;
+  z-index: 1;
+}
+
+/* FLOATING */
+@keyframes float {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-14px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+@media (max-width: 768px) {
+  .hero-right {
+    display: flex;
+    justify-content: center;
+  }
+}

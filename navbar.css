@@ -1,0 +1,75 @@
+html {
+  scroll-behavior: smooth; /* ✨ smooth navigation */
+}
+
+.navbar {
+  height: 80px;
+  padding: 0 80px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* LOGO */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+}
+
+.logo img {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%; /* 🔵 circle logo */
+}
+
+.logo span {
+  font-size: 22px;
+  font-weight: 600;
+  color: #a78bfa;
+}
+
+/* NAV LINKS */
+.nav-links {
+  display: flex;
+  gap: 40px;
+  list-style: none;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #cbd5f5;
+  font-size: 16px;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #ffffff;
+}
+
+/* RIGHT SIDE */
+.nav-actions {
+  display: flex;
+  gap: 16px;
+}
+
+/* ICON BUTTON */
+.icon-btn {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: rgba(167, 139, 250, 0.15);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #a78bfa;
+  font-size: 18px;
+  transition: all 0.3s ease;
+}
+
+.icon-btn:hover {
+  background: linear-gradient(135deg, #7c3aed, #9333ea);
+  color: white;
+  transform: translateY(-2px);
+}
